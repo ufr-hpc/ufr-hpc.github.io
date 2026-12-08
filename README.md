@@ -1,3 +1,3 @@
 # ufr-hpc.github.io
 
-Website redirect from cluster to www.
+Website redirect touni-freiburg.de/rz
