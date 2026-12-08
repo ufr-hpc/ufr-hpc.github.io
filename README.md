@@ -1,3 +1,3 @@
 # ufr-hpc.github.io
 
-Website redirect touni-freiburg.de/rz
+Website redirect to uni-freiburg.de/rz
